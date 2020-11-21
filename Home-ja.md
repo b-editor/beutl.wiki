@@ -1,3 +1,0 @@
-# BEditor wikiへようこそ
-
-このwikiではBEditorの使い方やプラグインの作り方について紹介します
