@@ -1,4 +1,4 @@
-## BEditor Preview 3 (2020年内)
+## BEditor Preview 3
 3回目のプレビューでは以下が含まれます
 
 |特徴|説明|状態|
