@@ -8,4 +8,4 @@ BEditorとAviUtl Exeditの相互運用ツールです。
 3. Luaスクリプト
 
 
-* BEditorとAviUtl Exeditで編集データの構造が違うため含まれない可能性があります
+(*) BEditorとAviUtl Exeditで編集データの構造が違うため含まれない可能性があります
