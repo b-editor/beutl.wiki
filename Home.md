@@ -5,9 +5,9 @@
 * プラグインによって拡張が可能
 * .NET上で動作する
 
-## Roadmap
+## バージョン
 
-* [Roadmap](Roadmap)
+* [バージョン](バージョン)
 
 ## Plugins
 
