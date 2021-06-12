@@ -5,10 +5,6 @@
 * プラグインによって拡張が可能
 * .NET上で動作する
 
-## バージョン
-
-* [バージョン](バージョン)
-
 ## Plugins
 
 * [BEditor.Extensions.AviUtl](BEditor.Extensions.AviUtl)
